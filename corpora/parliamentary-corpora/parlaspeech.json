@@ -1,0 +1,21 @@
+{
+      "Name": "Spoken corpora of parliamentary debates ParlaSpeech 4.0",
+      "URL": "http://hdl.handle.net/11356/1885",
+	"Family": "Parliamentary corpora",
+      "Description": "This corpus collection is built from the transcripts of the Croatian, Serbian, Slovenian, Polish, and Czech subsets of <a href=\"http://hdl.handle.net/11356/1859\">ParlaMint 4.0</a>.\nThis collection is enriched with automatic annotations of filled and silent pauses, word- and grapheme-level alignment (only in Croatian and Serbian), primary stress in multisyllabic words (Croatian and Serbian only), as well as sentiment and topic labels based on the transcripts.The syntactic parsing follows the Universal Dependencies framework.\nThe collection is available for download through CLARIN.SI and for online querying through CLARIN.SI's noSketch Engine concordancer.",
+      "Language": ["hrv", "ces", "pol", "srp", "slv"],
+      "Licence": "CC BY-SA 4.0",
+      "Size": ["77,327,430 words", "3,901,578 sentences", "10,313 hours"],
+      "Annotation": ["tokenised", "MSD-tagged", "lemmatised", "syntactically parsed"],
+      "Infrastructure": "CLARIN",
+      "Access": {
+	"Concordancer (Czech)": "https://www.clarin.si/ske/#dashboard?corpname=parlaspeech4_cz",
+	"Concordancer (Croatian)": "https://www.clarin.si/ske/#dashboard?corpname=parlaspeech4_hr",
+	"Concordancer (Polish)": "https://www.clarin.si/ske/#dashboard?corpname=parlaspeech4_pl",
+	"Concordancer (Serbian)": "https://www.clarin.si/ske/#dashboard?corpname=parlaspeech4_rs",
+	"Concordancer (Slovenian)": "https://www.clarin.si/ske/#dashboard?corpname=parlaspeech4_si",
+	"Download (transcriptions)": "http://hdl.handle.net/11356/1889",
+	"Download (audio)": "http://hdl.handle.net/11356/1885"
+	},
+      "Publication": "https://www.zotero.org/groups/562080/clarin/items/itemKey/RLYUKAND"
+}
