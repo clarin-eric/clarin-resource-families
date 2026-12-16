@@ -10,7 +10,7 @@
       "Infrastructure": "CLARIN",
       "Access": {
 	"Concordancer (noSketch)": "https://www.clarin.si/ske/#dashboard?corpname=speriodika",
-	"Concordancer (KonText)": "https://www.clarin.si/kontext/query?corpname=speriodika"
+	"Concordancer (KonText)": "https://www.clarin.si/kontext/query?corpname=speriodika",
 	"Download": "http://hdl.handle.net/11356/1881"
 	},
       "Publication": "https://www.zotero.org/groups/562080/clarin/items/itemKey/MFKASCIS"
