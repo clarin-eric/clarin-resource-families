@@ -1,0 +1,16 @@
+{
+      "Name": "Disasters corpus in classical Arabic sources DiCCAS",
+      "URL": "http://hdl.handle.net/11356/2097",
+	"Family": "Historical corpora",
+      "Description": "This corpus has been designed to allow historians to compare different accounts and narratives of disasters in a variety of classical Arabic sources.\nThe corpus encompasses a diverse range of materials, including the Qur’an and the ḥadīth collections Saḥīḥ al-Bukhārī and Saḥīḥ Muslim, as well as several significant historical works, such as al-Ṭabarī’s Kitāb Tārīkh al-rusul wa-l-mulūk and Ibn Taghrībirdī’s Kitāb al-Nujūm al-zāhira fī mulūk Miṣr wa-l-Qāhira. The corpus also incorporates adab texts by al-Jāhiẓ, notably his Rasāʾil, and Ibn al-Jawzī’s al-Mudhish.\nThe corpus is available for download from CLARIN.SI and for online browsing through the noSketch Engine concordancer.",
+      "Language": ["ara"],
+      "Licence": "CC BY-NC-SA 4.0",
+      "Size": ["289,480 tokens", "10 texts"],
+      "Annotation": ["tokenised", "lemmatised", "PoS-tagged"],
+      "Infrastructure": "CLARIN",
+      "Access": {
+	"Download": "http://hdl.handle.net/11356/2097",
+	"Concordancer": "https://www.clarin.si/ske/#dashboard?corpname=diccas_ar"
+	},
+      "Publication": "https://www.zotero.org/groups/562080/clarin/items/itemKey/768E8EF9"
+}
